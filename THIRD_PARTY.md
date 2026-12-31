@@ -31,25 +31,21 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Source Sans 3
+## Libre Bodoni
 
-- Project: https://github.com/adobe-fonts/source-sans
-- Files: `assets/fonts/nwpStKy2OAdR1K-IwhWudF-R3w8aZQ.woff2`, `assets/fonts/nwpStKy2OAdR1K-IwhWudF-R3wEaZfrc.woff2`
+- Project: https://github.com/google/fonts/tree/main/ofl/librebodoni
+- Files: `assets/fonts/libre-bodoni-latin.woff2`, `assets/fonts/libre-bodoni-latin-ext.woff2`, `assets/fonts/libre-bodoni-italic-latin.woff2`, `assets/fonts/libre-bodoni-italic-latin-ext.woff2`
 - License: SIL Open Font License 1.1
-- Copyright 2010-2023 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
 
-## Source Serif 4
+## Instrument Sans
 
-- Project: https://github.com/adobe-fonts/source-serif
-- Files: `assets/fonts/vEFI2_tTDB4M7-auWDN0ahZJW1gb8tc.woff2`, `assets/fonts/vEFI2_tTDB4M7-auWDN0ahZJW1gV8tenXg.woff2`
+- Project: https://github.com/google/fonts/tree/main/ofl/instrumentsans
+- Files: `assets/fonts/instrument-sans-latin.woff2`, `assets/fonts/instrument-sans-latin-ext.woff2`, `assets/fonts/instrument-sans-italic-latin.woff2`, `assets/fonts/instrument-sans-italic-latin-ext.woff2`
 - License: SIL Open Font License 1.1
-- Copyright 2014-2023 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
 
 ## SIL Open Font License 1.1
 
-The Source Sans 3 and Source Serif 4 font files are licensed under the SIL Open Font License, Version 1.1. The full license text is available at https://scripts.sil.org/OFL and is reproduced below.
-
-Copyright (c) 2010-2023 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+The Libre Bodoni and Instrument Sans font files are licensed under the SIL Open Font License, Version 1.1. The full license text is available at https://scripts.sil.org/OFL and is reproduced below.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

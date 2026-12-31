@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jonathan Altland Convicted of Aggravated Assault on a Police Officer and Unlawful Flight from Law Enforcement | Pinal County Attorney</title>
   <meta name="description" content="“Public Safety is our top priority and this verdict is a reflection of my tough-on-crime approach.” said County Attorney Miller.">
-  <link rel="icon" href="../assets/images/cropped-PCA-Primary-32x32.png" sizes="32x32">
+  <link rel="icon" href="../assets/images/live/seal.webp">
   <link rel="apple-touch-icon" href="../assets/images/cropped-PCA-Primary-180x180.png">
   <link rel="stylesheet" href="../css/fonts.css">
   <link rel="stylesheet" href="../css/site.css">
@@ -13,112 +13,89 @@
     (function () {
       try {
         var stored = localStorage.getItem("pcao-theme");
-        var dark = stored ? stored === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
-        if (dark) document.documentElement.classList.add("dark");
+        if (stored === "dark") document.documentElement.classList.add("dark");
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("js-anim");
       } catch (e) {}
     })();
   </script>
 </head>
-<body>
+<body class="inner">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="sticky top-0 z-40 border-b border-navy-900/10 bg-sand-50/95 backdrop-blur dark:border-white/10 dark:bg-navy-950/95">
-    <div class="bg-navy-900 text-sand-50">
-      <div class="wrap flex flex-wrap items-center justify-between gap-2 py-2 text-sm">
-        <p>Pinal County Attorney's Office · Florence, Arizona</p>
-        <p>
-          <a class="underline-offset-2 hover:underline" href="tel:+15208666271">(520) 866-6271</a>
-          <span aria-hidden="true"> · </span>
-          <a class="underline-offset-2 hover:underline" href="mailto:pinalcountyattorney@pinal.gov">pinalcountyattorney@pinal.gov</a>
-        </p>
-      </div>
-    </div>
-    <div class="wrap flex items-center justify-between gap-4 py-3">
-      <a class="flex items-center gap-3" href="../index.html">
-        <img src="../assets/images/PCAO-logo-2.svg" alt="Pinal County Attorney's Office seal" width="56" height="56" class="h-14 w-14">
-        <span>
-          <span class="block font-serif text-lg font-semibold leading-tight text-navy-900 dark:text-sand-50">Pinal County Attorney</span>
-          <span class="block text-sm text-ink-800 dark:text-sand-100">Brad Miller</span>
-        </span>
-      </a>
-      <nav class="hidden items-center gap-1 xl:flex" aria-label="Primary">
-        <a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../index.html">Home</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../about-the-office.html">The Office</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../about-brad-miller.html">County Attorney</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../victim-services.html">Victim Services</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../press-releases.html" aria-current="page">Press Releases</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../in-the-news.html">In The News</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../contact.html">Contact</a>
-        <details class="relative">
-          <summary class="cursor-pointer list-none rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800">More</summary>
-          <div class="absolute right-0 mt-2 w-64 rounded-xl border border-navy-900/10 bg-white py-2 shadow-lg dark:border-white/10 dark:bg-navy-900">
-            <a class="block px-3 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../org-chart.html">Organizational Chart</a><a class="block px-3 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../gallery.html">Gallery</a><a class="block px-3 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../criminal-statistics.html">Criminal Statistics</a><a class="block px-3 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a>
-          </div>
-        </details>
-      </nav>
-      <div class="flex items-center gap-2">
-        <button type="button" data-theme-toggle class="rounded-md border border-navy-900/15 px-3 py-2 text-sm font-semibold text-navy-900 dark:border-white/20 dark:text-sand-50" aria-pressed="false">Theme</button>
-        <button type="button" data-menu-toggle class="rounded-md border border-navy-900/15 px-3 py-2 text-sm font-semibold text-navy-900 xl:hidden dark:border-white/20 dark:text-sand-50" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
-      </div>
-    </div>
-    <div id="mobile-menu" class="border-t border-navy-900/10 xl:hidden dark:border-white/10" hidden>
-      <nav class="wrap flex flex-col py-3" aria-label="Mobile">
-        <a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../index.html">Home</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../about-the-office.html">The Office</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../about-brad-miller.html">County Attorney</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../victim-services.html">Victim Services</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../press-releases.html" aria-current="page">Press Releases</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../in-the-news.html">In The News</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../contact.html">Contact</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../org-chart.html">Organizational Chart</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../gallery.html">Gallery</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="../criminal-statistics.html">Criminal Statistics</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a>
-      </nav>
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="Pinal County Attorney home">
+      <img src="../assets/images/live/seal.webp" alt="" width="42" height="42">
+      <span class="brand-name">Pinal County<br>Attorney</span>
+    </a>
+    <nav class="nav-desktop" aria-label="Primary">
+      <a href="../about-the-office.html">The Office</a><a href="../about-brad-miller.html">County Attorney</a><a href="../victim-services.html">Victim Services</a><a href="../press-releases.html" aria-current="page">Press &amp; News</a><a href="../contact.html">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <a class="header-cta" href="../victim-services.html">Get help</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">Dark</button>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </div>
   </header>
-  <main id="main">
+  <div id="mobile-menu" class="menu-overlay" hidden>
+    <nav aria-label="Site">
+      <a href="../index.html">Home</a><a href="../about-the-office.html">The Office</a><a href="../about-brad-miller.html">County Attorney</a><a href="../victim-services.html">Victim Services</a><a href="../press-releases.html" aria-current="page">Press &amp; News</a><a href="../contact.html">Contact</a><a href="../org-chart.html">Organizational Chart</a><a href="../criminal-statistics.html">Criminal Statistics</a><a href="../in-the-news.html">In The News</a><a href="../gallery.html">Photographs</a><a href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a>
+    </nav>
+  </div>
+  <main id="main" class="site-main">
     
-        <article class="wrap py-12">
-          <p class="eyebrow">For Immediate Release</p>
-          <h1 class="mt-3 max-w-4xl font-serif text-4xl font-semibold text-navy-900 dark:text-sand-50">Jonathan Altland Convicted of Aggravated Assault on a Police Officer and Unlawful Flight from Law Enforcement</h1>
-          <p class="mt-4 text-ink-800 dark:text-sand-100">Phoenix, AZ – February 7th, 2025 | Media Contact: Sara Workman, sara.workman@pinal.gov, (520) 738-3461</p>
-          <div class="prose-pcao mt-8"><p>Pinal County Attorney Brad Miller announces that Jonathan Altland was convicted by a jury on February 6, 2025 of a count of aggravated assault of a police officer and unlawful flight from law enforcement.</p><p>“Those who assault or run from law enforcement will be held accountable to the full extent of the law. We thank Gina Cucuzella and Patrick Johnson for their excellent work on this case to ensure that Pinal County continues to be tough on crime. Public Safety is our top priority and this verdict is a reflection of my tough-on-crime approach.” said County Attorney Miller.</p><p>On April 29, 2021, Deputy Nathaniel Clark attempted to conduct a traffic stop on the defendant near Picacho, Arizona. The defendant fled from Deputy Clark at over 120 MPH. During the pursuit, the defendant fired a gun at Deputy Clark, with one bullet striking the windshield. The defendant continued through Coolidge and then to Chandler, onto the 202 driving the wrong way and eventually into a fence of the San Tan Ford car dealership.</p><p>The defendant faces twenty-one years in prison for shooting at a law enforcement officer and his unlawful flight from police. “The Pinal County Attorney’s Office respects our men and women in blue and will seek a maximum term for the defendant’s crimes,” said Pinal County Attorney Brad Miller.</p></div>
-          <p class="mt-8"><a class="btn-primary" href="../assets/docs/FOR-IMMEDIATE-RELEASE2.7.25-3-1.pdf" target="_blank" rel="noopener noreferrer">Download Press Release</a></p>
-          <div class="prose-pcao mt-10 border-t border-navy-900/10 pt-8 dark:border-white/10">
+        <article class="article-page">
+          <p class="kicker">For Immediate Release</p>
+          <h1>Jonathan Altland Convicted of Aggravated Assault on a Police Officer and Unlawful Flight from Law Enforcement</h1>
+          <p style="margin-top:18px;color:var(--fg-soft)">Phoenix, AZ – February 7th, 2025 | Media Contact: Sara Workman, sara.workman@pinal.gov, (520) 738-3461</p>
+          <div class="prose" style="margin-top:32px"><p>Pinal County Attorney Brad Miller announces that Jonathan Altland was convicted by a jury on February 6, 2025 of a count of aggravated assault of a police officer and unlawful flight from law enforcement.</p><p>“Those who assault or run from law enforcement will be held accountable to the full extent of the law. We thank Gina Cucuzella and Patrick Johnson for their excellent work on this case to ensure that Pinal County continues to be tough on crime. Public Safety is our top priority and this verdict is a reflection of my tough-on-crime approach.” said County Attorney Miller.</p><p>On April 29, 2021, Deputy Nathaniel Clark attempted to conduct a traffic stop on the defendant near Picacho, Arizona. The defendant fled from Deputy Clark at over 120 MPH. During the pursuit, the defendant fired a gun at Deputy Clark, with one bullet striking the windshield. The defendant continued through Coolidge and then to Chandler, onto the 202 driving the wrong way and eventually into a fence of the San Tan Ford car dealership.</p><p>The defendant faces twenty-one years in prison for shooting at a law enforcement officer and his unlawful flight from police. “The Pinal County Attorney’s Office respects our men and women in blue and will seek a maximum term for the defendant’s crimes,” said Pinal County Attorney Brad Miller.</p></div>
+          <p style="margin-top:32px"><a class="btn btn-primary" href="../assets/docs/FOR-IMMEDIATE-RELEASE2.7.25-3-1.pdf" target="_blank" rel="noopener noreferrer">Download Press Release</a></p>
+          <div class="prose" style="margin-top:40px;padding-top:28px;border-top:1px solid var(--line)">
             <p>The Pinal County Attorney’s Office is dedicated to prosecuting criminals, promoting justice, to ensure public safety throughout the county. Led by Brad Miller, a seasoned prosecutor with over 17 years of experience, the office is defined by its commitment to integrity and excellence. Brad Miller brings a distinguished record of public service to the role, including his tenure as a prosecutor in the Sex Crimes Bureau of the Maricopa County Attorney’s Office and his service as a Lieutenant Colonel in the United States Marine Corps Reserve. With a staff of over 180 professionals, the office prosecutes more than 2,500 felonies and 1,000 misdemeanors annually and provides over 25,000 services to crime victims, standing as the cornerstone of justice for Pinal County.</p>
           </div>
-          <p class="mt-8"><a class="btn-secondary" href="../press-releases.html">Back to Press Releases</a></p>
+          <p style="margin-top:32px"><a class="btn btn-secondary" href="../press-releases.html">Back to Press &amp; News</a></p>
         </article>
         
   </main>
-  <footer class="mt-16 border-t border-navy-900/10 bg-navy-900 text-sand-50">
-    <div class="wrap grid gap-10 py-12 md:grid-cols-3">
+  <footer class="site-footer">
+    <div class="footer-grid">
       <div>
-        <div class="mb-4 inline-block rounded-lg bg-sand-50 px-3 py-2">
-          <img src="../assets/images/Footer-logo.svg" alt="Pinal County and County Attorney logo" class="h-16 w-auto">
-        </div>
-        <p class="max-w-sm text-sm leading-6 text-sand-100">The Pinal County Attorney's Office seeks the fair and impartial administration of justice for all.</p>
-        <p class="mt-4 text-sm"><a class="hover:underline" href="mailto:pinalcountyattorney@pinal.gov">pinalcountyattorney@pinal.gov</a><br>
-        <a class="hover:underline" href="tel:+15208666271">(520) 866-6271</a></p>
+        <h2>Pinal County Attorney</h2>
+        <p style="margin-top:12px">971 N. Jason Lopez Circle<br>Florence, AZ 85132</p>
+        <a href="tel:+15208666271">(520) 866-6271</a>
+        <a href="mailto:pinalcountyattorney@pinal.gov">pinalcountyattorney@pinal.gov</a>
       </div>
       <div>
-        <h2 class="font-serif text-lg">Office</h2>
-        <ul class="mt-3 space-y-2 text-sm">
-          <li><a class="hover:underline" href="../press-releases.html">Press Releases</a></li>
-          <li><a class="hover:underline" href="../in-the-news.html">In The News</a></li>
-          <li><a class="hover:underline" href="../victim-services.html">Victim Services</a></li>
-          <li><a class="hover:underline" href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a></li>
-          <li><a class="hover:underline" href="https://app.powerbigov.us/view?r=eyJrIjoiYjdiMzYyMjQtNDM3NS00OWMzLTk4YjctNWEwYTRkYWI5YTczIiwidCI6ImNkMmUzMDI1LTIyN2ItNDQ1Yy04ZmU4LWQxYzU3NTI4NzMzNyJ9" target="_blank" rel="noopener noreferrer">Criminal Statistics</a></li>
-          <li><a class="hover:underline" href="../contact.html">Contact Us</a></li>
-        </ul>
+        <h2>The Office</h2>
+        <a href="../press-releases.html">Press &amp; News</a>
+        <a href="../victim-services.html">Victim Services</a>
+        <a href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a>
+        <a href="../criminal-statistics.html">Criminal Statistics</a>
       </div>
       <div>
-        <h2 class="font-serif text-lg">Pinal County</h2>
-        <ul class="mt-3 space-y-2 text-sm">
-          <li><a class="hover:underline" href="https://www.pinal.gov/" target="_blank" rel="noopener noreferrer">Pinal County</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/157/Departments" target="_blank" rel="noopener noreferrer">Offices &amp; Departments</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/374/Board-of-Supervisors" target="_blank" rel="noopener noreferrer">Board of Supervisors</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/473/Boards-Commissions" target="_blank" rel="noopener noreferrer">Boards &amp; Commissions</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/1335/" target="_blank" rel="noopener noreferrer">Pinal Emergency Notification System (PENS)</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/293/Public-Records-Request" target="_blank" rel="noopener noreferrer">Public Record Request</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/QuickLinks.aspx?CID=690" target="_blank" rel="noopener noreferrer">County Resources</a></li>
-        </ul>
-        <p class="mt-4 flex gap-4 text-sm">
-          <a class="hover:underline" href="https://www.facebook.com/PCAOAZ" target="_blank" rel="noopener noreferrer">Facebook</a>
-          <a class="hover:underline" href="https://www.instagram.com/PCAOAZ" target="_blank" rel="noopener noreferrer">Instagram</a>
-          <a class="hover:underline" href="https://x.com/PCAOAZ" target="_blank" rel="noopener noreferrer">X</a>
-        </p>
+        <h2>Contact</h2>
+        <a href="mailto:PCAO.Media@pinal.gov">Media: PCAO.Media@pinal.gov</a>
+        <a href="tel:+15205177650">(520) 517-7650</a>
+        <a href="../contact.html">Contact the office</a>
+        <a href="../privacy-policy.html">Privacy Policy</a>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <a href="https://www.youtube.com/@PCAOAZ" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.instagram.com/PCAOAZ" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.facebook.com/PCAOAZ" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://x.com/PCAOAZ" target="_blank" rel="noopener noreferrer">X</a>
       </div>
     </div>
-    <div class="border-t border-white/10">
-      <div class="wrap flex flex-wrap items-center justify-between gap-3 py-4 text-sm text-sand-100">
-        <p>2026 © Pinal County Attorney | All Rights Reserved</p>
-        <p><a class="hover:underline" href="../privacy-policy.html">Privacy Policy</a></p>
-      </div>
+    <nav class="footer-links" aria-label="Pinal County">
+      <a href="https://www.pinal.gov/157/Departments" target="_blank" rel="noopener noreferrer">Offices &amp; Departments</a>
+      <a href="https://www.pinal.gov/374/Board-of-Supervisors" target="_blank" rel="noopener noreferrer">Board of Supervisors</a>
+      <a href="https://www.pinal.gov/473/Boards-Commissions" target="_blank" rel="noopener noreferrer">Boards &amp; Commissions</a>
+      <a href="https://www.pinal.gov/1335/" target="_blank" rel="noopener noreferrer">Emergency Notifications (PENS)</a>
+      <a href="https://www.pinal.gov/293/Public-Records-Request" target="_blank" rel="noopener noreferrer">Public Records Requests</a>
+      <a href="https://www.pinal.gov/QuickLinks.aspx?CID=690" target="_blank" rel="noopener noreferrer">County Resources</a>
+    </nav>
+    <div class="footer-bar">
+      <span>In an emergency, call 911.</span>
+      <span>© 2026 Pinal County Attorney. All rights reserved.</span>
     </div>
   </footer>
   <script src="../js/site.js"></script>

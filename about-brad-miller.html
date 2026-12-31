@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Brad Miller | Pinal County Attorney</title>
+  <title>Brad Miller, Pinal County Attorney | Biography</title>
   <meta name="description" content="Biography of Pinal County Attorney Brad Miller.">
-  <link rel="icon" href="assets/images/cropped-PCA-Primary-32x32.png" sizes="32x32">
+  <link rel="icon" href="assets/images/live/seal.webp">
   <link rel="apple-touch-icon" href="assets/images/cropped-PCA-Primary-180x180.png">
   <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/site.css">
@@ -13,142 +13,109 @@
     (function () {
       try {
         var stored = localStorage.getItem("pcao-theme");
-        var dark = stored ? stored === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
-        if (dark) document.documentElement.classList.add("dark");
+        if (stored === "dark") document.documentElement.classList.add("dark");
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("js-anim");
       } catch (e) {}
     })();
   </script>
 </head>
-<body>
+<body class="inner">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="sticky top-0 z-40 border-b border-navy-900/10 bg-sand-50/95 backdrop-blur dark:border-white/10 dark:bg-navy-950/95">
-    <div class="bg-navy-900 text-sand-50">
-      <div class="wrap flex flex-wrap items-center justify-between gap-2 py-2 text-sm">
-        <p>Pinal County Attorney's Office · Florence, Arizona</p>
-        <p>
-          <a class="underline-offset-2 hover:underline" href="tel:+15208666271">(520) 866-6271</a>
-          <span aria-hidden="true"> · </span>
-          <a class="underline-offset-2 hover:underline" href="mailto:pinalcountyattorney@pinal.gov">pinalcountyattorney@pinal.gov</a>
-        </p>
-      </div>
-    </div>
-    <div class="wrap flex items-center justify-between gap-4 py-3">
-      <a class="flex items-center gap-3" href="index.html">
-        <img src="assets/images/PCAO-logo-2.svg" alt="Pinal County Attorney's Office seal" width="56" height="56" class="h-14 w-14">
-        <span>
-          <span class="block font-serif text-lg font-semibold leading-tight text-navy-900 dark:text-sand-50">Pinal County Attorney</span>
-          <span class="block text-sm text-ink-800 dark:text-sand-100">Brad Miller</span>
-        </span>
-      </a>
-      <nav class="hidden items-center gap-1 xl:flex" aria-label="Primary">
-        <a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="index.html">Home</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="about-the-office.html">The Office</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="about-brad-miller.html" aria-current="page">County Attorney</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="victim-services.html">Victim Services</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="press-releases.html">Press Releases</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="in-the-news.html">In The News</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="contact.html">Contact</a>
-        <details class="relative">
-          <summary class="cursor-pointer list-none rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800">More</summary>
-          <div class="absolute right-0 mt-2 w-64 rounded-xl border border-navy-900/10 bg-white py-2 shadow-lg dark:border-white/10 dark:bg-navy-900">
-            <a class="block px-3 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="org-chart.html">Organizational Chart</a><a class="block px-3 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="gallery.html">Gallery</a><a class="block px-3 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="criminal-statistics.html">Criminal Statistics</a><a class="block px-3 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a>
-          </div>
-        </details>
-      </nav>
-      <div class="flex items-center gap-2">
-        <button type="button" data-theme-toggle class="rounded-md border border-navy-900/15 px-3 py-2 text-sm font-semibold text-navy-900 dark:border-white/20 dark:text-sand-50" aria-pressed="false">Theme</button>
-        <button type="button" data-menu-toggle class="rounded-md border border-navy-900/15 px-3 py-2 text-sm font-semibold text-navy-900 xl:hidden dark:border-white/20 dark:text-sand-50" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
-      </div>
-    </div>
-    <div id="mobile-menu" class="border-t border-navy-900/10 xl:hidden dark:border-white/10" hidden>
-      <nav class="wrap flex flex-col py-3" aria-label="Mobile">
-        <a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="index.html">Home</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="about-the-office.html">The Office</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="about-brad-miller.html" aria-current="page">County Attorney</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="victim-services.html">Victim Services</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="press-releases.html">Press Releases</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="in-the-news.html">In The News</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="contact.html">Contact</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="org-chart.html">Organizational Chart</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="gallery.html">Gallery</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="criminal-statistics.html">Criminal Statistics</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a>
-      </nav>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Pinal County Attorney home">
+      <img src="assets/images/live/seal.webp" alt="" width="42" height="42">
+      <span class="brand-name">Pinal County<br>Attorney</span>
+    </a>
+    <nav class="nav-desktop" aria-label="Primary">
+      <a href="about-the-office.html">The Office</a><a href="about-brad-miller.html" aria-current="page">County Attorney</a><a href="victim-services.html">Victim Services</a><a href="press-releases.html">Press &amp; News</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <a class="header-cta" href="victim-services.html">Get help</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">Dark</button>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </div>
   </header>
-  <main id="main">
+  <div id="mobile-menu" class="menu-overlay" hidden>
+    <nav aria-label="Site">
+      <a href="index.html">Home</a><a href="about-the-office.html">The Office</a><a href="about-brad-miller.html" aria-current="page">County Attorney</a><a href="victim-services.html">Victim Services</a><a href="press-releases.html">Press &amp; News</a><a href="contact.html">Contact</a><a href="org-chart.html">Organizational Chart</a><a href="criminal-statistics.html">Criminal Statistics</a><a href="in-the-news.html">In The News</a><a href="gallery.html">Photographs</a><a href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a>
+    </nav>
+  </div>
+  <main id="main" class="site-main">
     
-    <section class="border-b border-navy-900/10 bg-white dark:border-white/10 dark:bg-navy-900">
-      <div class="wrap py-12">
-        <p class="eyebrow">Your Pinal County Attorney</p>
-        <h1 class="mt-3 font-serif text-4xl font-semibold tracking-tight text-navy-900 dark:text-sand-50">Brad Miller</h1>
-        
-      </div>
+    <section class="page-hero wrap">
+      <p class="kicker">Your Pinal County Attorney</p>
+      <h1>Brad Miller</h1>
+      <p class="lead">Brad Miller has served as Pinal County Attorney since January 2025. Based in Florence, Arizona, he is an experienced trial attorney and a lieutenant colonel in the Marine Corps Reserve, with a career that spans both legal practice and military service.</p>
     </section>
     
-    <section class="wrap grid gap-10 py-12 lg:grid-cols-[0.8fr_1.2fr]">
-      <img src="assets/images/Brad-Miller-Pinal-County-Attorney.jpg" alt="Brad Miller Pinal County Attorney Photo" class="rounded-2xl object-cover">
-      <div class="prose-pcao">
-        <p>Brad Miller is a distinguished attorney and Marine Corps Reserve officer based in Florence, Arizona. With a robust career spanning both legal practice and military service, Brad has made significant contributions in both fields.</p>
-        <p>Starting his legal career in 2007, Brad initially worked as a Tax Associate Attorney at Helm, Livesay, Worthington, Ltd., where he specialized in property tax-related matters for Maricopa County. From 2008 to 2017, he served in the Maricopa County Attorney's Office's Special Victims Unit, where he prosecuted high-profile cases involving sexual crimes, securing numerous jury verdicts and receiving the Justice Achievement Award for seven consecutive life-time convictions.</p>
+    <section class="page-section wrap bio-grid">
+      <img src="assets/images/live/portrait.jpg" alt="Official portrait of Brad Miller" style="border-radius:24px">
+      <div class="prose">
+        <h2>Early Career</h2>
+        <p>Starting his legal career in 2007, Brad initially worked as a Tax Associate Attorney at Helm, Livesay, Worthington, Ltd., where he specialized in property tax matters for Maricopa County.</p>
+        <p>From 2008 to 2017, he served in the Special Victims Unit of the Maricopa County Attorney’s Office, where he prosecuted high-profile cases involving sexual crimes, securing numerous jury verdicts and receiving the Justice Achievement Award for seven consecutive lifetime convictions.</p>
+        <h2>Private Practice</h2>
+        <p class="award">Top 10 Defense Verdicts, State Bar of Arizona, 2019</p>
+        <p>In 2017, Brad founded his own law firm, Brad Miller Law Office, where he handled civil litigation and criminal defense. In 2019, the State Bar of Arizona recognized his work with an award for one of the Top 10 Defense Verdicts. Notable achievements include successful jury verdicts in complex federal cases, significant settlements, and pro bono work for veterans and educational institutions in Phoenix.</p>
+        <h2>United States Marine Corps</h2>
+        <p>Parallel to his civilian legal career, Brad has served in the United States Marine Corps since 2010. He is Headquarters Detachment Commander for 4th Civil Affairs Group. He has also served as Staff Judge Advocate for 4th Marine Division, based in New Orleans, Louisiana, and has provided legal advice on rules of engagement, the law of war, and policy in ethics, financial management, and risk assessment.</p>
+        <p>Brad Miller continues to serve both his country and his community, balancing his roles as County Attorney and Marine Corps officer.</p>
+        <h2>Education</h2>
+        <p>Bachelor of Science in Business with a focus on Finance, Liberty University, 2004</p>
+        <p>Juris Doctor, Liberty University School of Law, 2007</p>
+        <p>Officer Candidates School, The Basic School, and the Command and Staff College at Marine Corps University</p>
       </div>
     </section>
-    <section class="bg-white py-12 dark:bg-navy-900">
-      <div class="wrap">
-        <p class="eyebrow">2019 Arizona State Bar</p>
-        <h2 class="mt-2 font-serif text-3xl text-navy-900 dark:text-sand-50">Top 10 Defense Verdicts</h2>
-        <div class="prose-pcao mt-4">
-          <p>In 2017, Brad founded his own law firm, Brad Miller Law Office, where he has handled civil litigation and criminal defense. His work has been recognized with the 2019 Arizona State Bar award for one of the Top 10 Defense Verdicts. Notable achievements include successful jury verdicts in complex federal cases, significant settlements, and pro bono work for veterans and educational institutions in Phoenix.</p>
-        </div>
-        <div class="mt-8 grid gap-4 md:grid-cols-3">
-          <img src="assets/images/Brad-Attorney-2.jpg" alt="Brad Miller at speaking at town hall meeting" class="h-56 w-full rounded-xl object-cover">
-          <img src="assets/images/Brad-Attorney-3.jpg" alt="Brad Miller being interviewed by local news station" class="h-56 w-full rounded-xl object-cover">
-          <img src="assets/images/Brad-Attorney-1.jpg" alt="Brad Miller speaking at a town hall" class="h-56 w-full rounded-xl object-cover">
-        </div>
+    <section class="page-section wrap">
+      <div class="photo-grid">
+        <figure class="photo-card"><img src="assets/images/live/coffee.jpg" alt="Brad Miller, in an office polo shirt, talking with veterans"><figcaption>Speaking with veterans</figcaption></figure>
+        <figure class="photo-card"><img src="assets/images/live/hill.jpg" alt="Brad Miller seated in conversation with Congressman Abraham Hamadeh between Arizona and American flags"><figcaption>Meeting with Congressman Abraham Hamadeh</figcaption></figure>
+        <figure class="photo-card"><img src="assets/images/live/capitol.jpg" alt="Brad Miller, seen from behind, walking toward the United States Capitol"><figcaption>Walking toward the U.S. Capitol</figcaption></figure>
       </div>
-    </section>
-    <section class="wrap grid items-center gap-10 py-12 lg:grid-cols-2">
-      <div>
-        <p class="eyebrow">Since 2019</p>
-        <h2 class="mt-2 font-serif text-3xl text-navy-900 dark:text-sand-50">United States Marine Corps</h2>
-        <div class="prose-pcao mt-4">
-          <p>Parallel to his civilian legal career, Brad has served in the United States Marine Corps since 2010, currently holding the position of Staff Judge Advocate for 4th Marine Division based in New Orleans, Louisiana. His military service includes providing legal advice on various matters including rules of engagement, law of war, and policy drafting in ethics, financial management, and risk assessment.</p>
-          <p>Brad's educational background is comprehensive, with a Bachelor of Science in Business with a focus on Finance from Liberty University in 2004, followed by a Juris Doctor from Liberty University School of Law in 2007. His military education includes Officer Candidate’s School, The Basic School, and the Command and Staff College at Marine Corps University.</p>
-          <p>Brad Miller continues to serve both his country and community, balancing his roles as a dedicated lawyer and a committed Marine Corps officer, making impactful contributions in both arenas.</p>
-        </div>
-      </div>
-      <img src="assets/images/Brad-Miller-USMC.jpg" alt="Brad Miller USMC Photo" class="rounded-2xl object-cover">
     </section>
     
   </main>
-  <footer class="mt-16 border-t border-navy-900/10 bg-navy-900 text-sand-50">
-    <div class="wrap grid gap-10 py-12 md:grid-cols-3">
+  <footer class="site-footer">
+    <div class="footer-grid">
       <div>
-        <div class="mb-4 inline-block rounded-lg bg-sand-50 px-3 py-2">
-          <img src="assets/images/Footer-logo.svg" alt="Pinal County and County Attorney logo" class="h-16 w-auto">
-        </div>
-        <p class="max-w-sm text-sm leading-6 text-sand-100">The Pinal County Attorney's Office seeks the fair and impartial administration of justice for all.</p>
-        <p class="mt-4 text-sm"><a class="hover:underline" href="mailto:pinalcountyattorney@pinal.gov">pinalcountyattorney@pinal.gov</a><br>
-        <a class="hover:underline" href="tel:+15208666271">(520) 866-6271</a></p>
+        <h2>Pinal County Attorney</h2>
+        <p style="margin-top:12px">971 N. Jason Lopez Circle<br>Florence, AZ 85132</p>
+        <a href="tel:+15208666271">(520) 866-6271</a>
+        <a href="mailto:pinalcountyattorney@pinal.gov">pinalcountyattorney@pinal.gov</a>
       </div>
       <div>
-        <h2 class="font-serif text-lg">Office</h2>
-        <ul class="mt-3 space-y-2 text-sm">
-          <li><a class="hover:underline" href="press-releases.html">Press Releases</a></li>
-          <li><a class="hover:underline" href="in-the-news.html">In The News</a></li>
-          <li><a class="hover:underline" href="victim-services.html">Victim Services</a></li>
-          <li><a class="hover:underline" href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a></li>
-          <li><a class="hover:underline" href="https://app.powerbigov.us/view?r=eyJrIjoiYjdiMzYyMjQtNDM3NS00OWMzLTk4YjctNWEwYTRkYWI5YTczIiwidCI6ImNkMmUzMDI1LTIyN2ItNDQ1Yy04ZmU4LWQxYzU3NTI4NzMzNyJ9" target="_blank" rel="noopener noreferrer">Criminal Statistics</a></li>
-          <li><a class="hover:underline" href="contact.html">Contact Us</a></li>
-        </ul>
+        <h2>The Office</h2>
+        <a href="press-releases.html">Press &amp; News</a>
+        <a href="victim-services.html">Victim Services</a>
+        <a href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a>
+        <a href="criminal-statistics.html">Criminal Statistics</a>
       </div>
       <div>
-        <h2 class="font-serif text-lg">Pinal County</h2>
-        <ul class="mt-3 space-y-2 text-sm">
-          <li><a class="hover:underline" href="https://www.pinal.gov/" target="_blank" rel="noopener noreferrer">Pinal County</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/157/Departments" target="_blank" rel="noopener noreferrer">Offices &amp; Departments</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/374/Board-of-Supervisors" target="_blank" rel="noopener noreferrer">Board of Supervisors</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/473/Boards-Commissions" target="_blank" rel="noopener noreferrer">Boards &amp; Commissions</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/1335/" target="_blank" rel="noopener noreferrer">Pinal Emergency Notification System (PENS)</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/293/Public-Records-Request" target="_blank" rel="noopener noreferrer">Public Record Request</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/QuickLinks.aspx?CID=690" target="_blank" rel="noopener noreferrer">County Resources</a></li>
-        </ul>
-        <p class="mt-4 flex gap-4 text-sm">
-          <a class="hover:underline" href="https://www.facebook.com/PCAOAZ" target="_blank" rel="noopener noreferrer">Facebook</a>
-          <a class="hover:underline" href="https://www.instagram.com/PCAOAZ" target="_blank" rel="noopener noreferrer">Instagram</a>
-          <a class="hover:underline" href="https://x.com/PCAOAZ" target="_blank" rel="noopener noreferrer">X</a>
-        </p>
+        <h2>Contact</h2>
+        <a href="mailto:PCAO.Media@pinal.gov">Media: PCAO.Media@pinal.gov</a>
+        <a href="tel:+15205177650">(520) 517-7650</a>
+        <a href="contact.html">Contact the office</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <a href="https://www.youtube.com/@PCAOAZ" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.instagram.com/PCAOAZ" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.facebook.com/PCAOAZ" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://x.com/PCAOAZ" target="_blank" rel="noopener noreferrer">X</a>
       </div>
     </div>
-    <div class="border-t border-white/10">
-      <div class="wrap flex flex-wrap items-center justify-between gap-3 py-4 text-sm text-sand-100">
-        <p>2026 © Pinal County Attorney | All Rights Reserved</p>
-        <p><a class="hover:underline" href="privacy-policy.html">Privacy Policy</a></p>
-      </div>
+    <nav class="footer-links" aria-label="Pinal County">
+      <a href="https://www.pinal.gov/157/Departments" target="_blank" rel="noopener noreferrer">Offices &amp; Departments</a>
+      <a href="https://www.pinal.gov/374/Board-of-Supervisors" target="_blank" rel="noopener noreferrer">Board of Supervisors</a>
+      <a href="https://www.pinal.gov/473/Boards-Commissions" target="_blank" rel="noopener noreferrer">Boards &amp; Commissions</a>
+      <a href="https://www.pinal.gov/1335/" target="_blank" rel="noopener noreferrer">Emergency Notifications (PENS)</a>
+      <a href="https://www.pinal.gov/293/Public-Records-Request" target="_blank" rel="noopener noreferrer">Public Records Requests</a>
+      <a href="https://www.pinal.gov/QuickLinks.aspx?CID=690" target="_blank" rel="noopener noreferrer">County Resources</a>
+    </nav>
+    <div class="footer-bar">
+      <span>In an emergency, call 911.</span>
+      <span>© 2026 Pinal County Attorney. All rights reserved.</span>
     </div>
   </footer>
   <script src="js/site.js"></script>

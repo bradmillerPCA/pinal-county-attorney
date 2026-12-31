@@ -6,7 +6,7 @@
   "scripts": {
     "build:css": "tailwindcss -i ./src/input.css -o ./css/site.css --minify",
     "build:html": "python3 scripts/build_site.py",
-    "build": "npm run build:css && npm run build:html",
+    "build": "npm run build:html && npm run build:css",
     "preview": "python3 -m http.server 8080"
   },
   "license": "MIT",

@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Criminal Statistics | Pinal County Attorney</title>
-  <meta name="description" content="2025 criminal statistics snapshot and live dashboard link.">
-  <link rel="icon" href="assets/images/cropped-PCA-Primary-32x32.png" sizes="32x32">
+  <title>Pinal County Crime Statistics 2026 | County Attorney&#x27;s Office</title>
+  <meta name="description" content="2026 court cases handled by the Pinal County Attorney&#x27;s Office, January through November.">
+  <link rel="icon" href="assets/images/live/seal.webp">
   <link rel="apple-touch-icon" href="assets/images/cropped-PCA-Primary-180x180.png">
   <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/site.css">
@@ -13,119 +13,139 @@
     (function () {
       try {
         var stored = localStorage.getItem("pcao-theme");
-        var dark = stored ? stored === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
-        if (dark) document.documentElement.classList.add("dark");
+        if (stored === "dark") document.documentElement.classList.add("dark");
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("js-anim");
       } catch (e) {}
     })();
   </script>
 </head>
-<body>
+<body class="inner">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="sticky top-0 z-40 border-b border-navy-900/10 bg-sand-50/95 backdrop-blur dark:border-white/10 dark:bg-navy-950/95">
-    <div class="bg-navy-900 text-sand-50">
-      <div class="wrap flex flex-wrap items-center justify-between gap-2 py-2 text-sm">
-        <p>Pinal County Attorney's Office · Florence, Arizona</p>
-        <p>
-          <a class="underline-offset-2 hover:underline" href="tel:+15208666271">(520) 866-6271</a>
-          <span aria-hidden="true"> · </span>
-          <a class="underline-offset-2 hover:underline" href="mailto:pinalcountyattorney@pinal.gov">pinalcountyattorney@pinal.gov</a>
-        </p>
-      </div>
-    </div>
-    <div class="wrap flex items-center justify-between gap-4 py-3">
-      <a class="flex items-center gap-3" href="index.html">
-        <img src="assets/images/PCAO-logo-2.svg" alt="Pinal County Attorney's Office seal" width="56" height="56" class="h-14 w-14">
-        <span>
-          <span class="block font-serif text-lg font-semibold leading-tight text-navy-900 dark:text-sand-50">Pinal County Attorney</span>
-          <span class="block text-sm text-ink-800 dark:text-sand-100">Brad Miller</span>
-        </span>
-      </a>
-      <nav class="hidden items-center gap-1 xl:flex" aria-label="Primary">
-        <a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="index.html">Home</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="about-the-office.html">The Office</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="about-brad-miller.html">County Attorney</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="victim-services.html">Victim Services</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="press-releases.html">Press Releases</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="in-the-news.html">In The News</a><a class="rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="contact.html">Contact</a>
-        <details class="relative">
-          <summary class="cursor-pointer list-none rounded-md px-2 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800">More</summary>
-          <div class="absolute right-0 mt-2 w-64 rounded-xl border border-navy-900/10 bg-white py-2 shadow-lg dark:border-white/10 dark:bg-navy-900">
-            <a class="block px-3 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="org-chart.html">Organizational Chart</a><a class="block px-3 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="gallery.html">Gallery</a><a class="block px-3 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="criminal-statistics.html">Criminal Statistics</a><a class="block px-3 py-2 text-sm font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a>
-          </div>
-        </details>
-      </nav>
-      <div class="flex items-center gap-2">
-        <button type="button" data-theme-toggle class="rounded-md border border-navy-900/15 px-3 py-2 text-sm font-semibold text-navy-900 dark:border-white/20 dark:text-sand-50" aria-pressed="false">Theme</button>
-        <button type="button" data-menu-toggle class="rounded-md border border-navy-900/15 px-3 py-2 text-sm font-semibold text-navy-900 xl:hidden dark:border-white/20 dark:text-sand-50" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
-      </div>
-    </div>
-    <div id="mobile-menu" class="border-t border-navy-900/10 xl:hidden dark:border-white/10" hidden>
-      <nav class="wrap flex flex-col py-3" aria-label="Mobile">
-        <a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="index.html">Home</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="about-the-office.html">The Office</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="about-brad-miller.html">County Attorney</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="victim-services.html">Victim Services</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="press-releases.html">Press Releases</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="in-the-news.html">In The News</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="contact.html">Contact</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="org-chart.html">Organizational Chart</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="gallery.html">Gallery</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="criminal-statistics.html" aria-current="page">Criminal Statistics</a><a class="block rounded-md px-3 py-2 text-base font-semibold text-navy-900 hover:bg-sand-100 dark:text-sand-50 dark:hover:bg-navy-800" href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a>
-      </nav>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Pinal County Attorney home">
+      <img src="assets/images/live/seal.webp" alt="" width="42" height="42">
+      <span class="brand-name">Pinal County<br>Attorney</span>
+    </a>
+    <nav class="nav-desktop" aria-label="Primary">
+      <a href="about-the-office.html">The Office</a><a href="about-brad-miller.html">County Attorney</a><a href="victim-services.html">Victim Services</a><a href="press-releases.html">Press &amp; News</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <a class="header-cta" href="victim-services.html">Get help</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">Dark</button>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </div>
   </header>
-  <main id="main">
+  <div id="mobile-menu" class="menu-overlay" hidden>
+    <nav aria-label="Site">
+      <a href="index.html">Home</a><a href="about-the-office.html">The Office</a><a href="about-brad-miller.html">County Attorney</a><a href="victim-services.html">Victim Services</a><a href="press-releases.html">Press &amp; News</a><a href="contact.html">Contact</a><a href="org-chart.html">Organizational Chart</a><a href="criminal-statistics.html" aria-current="page">Criminal Statistics</a><a href="in-the-news.html">In The News</a><a href="gallery.html">Photographs</a><a href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a>
+    </nav>
+  </div>
+  <main id="main" class="site-main">
     
-    <section class="border-b border-navy-900/10 bg-white dark:border-white/10 dark:bg-navy-900">
-      <div class="wrap py-12">
-        <p class="eyebrow">Public data</p>
-        <h1 class="mt-3 font-serif text-4xl font-semibold tracking-tight text-navy-900 dark:text-sand-50">Criminal Statistics</h1>
-        <p class="mt-4 max-w-3xl text-lg leading-8 text-ink-800 dark:text-sand-100">These numbers are as of July 1st, 2025 and are updated periodically. To view exact data up to the day, open the live dashboard.</p>
-      </div>
+    <section class="page-hero wrap">
+      <p class="kicker">Public data</p>
+      <h1>Crime Statistics</h1>
+      <p class="lead">Court cases handled by the Pinal County Attorney’s Office in 2026, January through November.</p>
     </section>
     
-    <section class="wrap py-12">
-      <dl class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <div class="card"><dt class="text-sm">Cases Filed</dt><dd class="mt-2 font-serif text-4xl">1,271</dd></div>
-        <div class="card"><dt class="text-sm">Defendant: Male</dt><dd class="mt-2 font-serif text-4xl">77.73%</dd></div>
-        <div class="card"><dt class="text-sm">Drug Offense</dt><dd class="mt-2 font-serif text-4xl">32.49%</dd></div>
-        <div class="card"><dt class="text-sm">Methamphetamine or Fentanyl Related</dt><dd class="mt-2 font-serif text-4xl">69.12%</dd></div>
-      </dl>
-      <p class="mt-8"><a class="btn-primary" href="https://app.powerbigov.us/view?r=eyJrIjoiYjdiMzYyMjQtNDM3NS00OWMzLTk4YjctNWEwYTRkYWI5YTczIiwidCI6ImNkMmUzMDI1LTIyN2ItNDQ1Yy04ZmU4LWQxYzU3NTI4NzMzNyJ9" target="_blank" rel="noopener noreferrer">Open the live criminal statistics dashboard</a></p>
-      <img class="mt-8 rounded-2xl" src="assets/images/Criminal-statistics-2025.jpg" alt="Screenshot of criminal statistics for pinal county">
+    <section class="page-section wrap">
+      <p class="lead">Disclaimer: These numbers are for the year 2026 through November. December cases are not included.</p>
+      <div class="stat-grid" style="margin-top:28px">
+        <article class="info-card"><p class="series">Homicides</p><h2>28</h2></article>
+        <article class="info-card"><p class="series">Sex crimes</p><h2>93</h2></article>
+        <article class="info-card"><p class="series">Vehicular crimes</p><h2>1,491</h2></article>
+        <article class="info-card"><p class="series">Fentanyl-related</p><h2>13</h2></article>
+      </div>
+      <div class="prose" style="margin-top:36px">
+        <h2>What this counts</h2>
+        <p>Homicides include first degree murder (<a href="https://www.azleg.gov/ars/13/01105.htm" target="_blank" rel="noopener noreferrer">13-1105</a>), second degree murder (<a href="https://www.azleg.gov/ars/13/01104.htm" target="_blank" rel="noopener noreferrer">13-1104</a>), manslaughter (<a href="https://www.azleg.gov/ars/13/01103.htm" target="_blank" rel="noopener noreferrer">13-1103</a>), and negligent homicide (<a href="https://www.azleg.gov/ars/13/01102.htm" target="_blank" rel="noopener noreferrer">13-1102</a>), including attempts and conspiracies charged under those laws. Deaths caused by a driver are counted here when they are charged as manslaughter or negligent homicide.</p>
+        <p>Lead charge: first degree murder 15, manslaughter 8, negligent homicide 2, second degree murder 2, attempted second degree murder 1.</p>
+        <p>Sex crimes include sexual offenses in Title 13, Chapter 14 of Arizona law, sexual exploitation of a minor (<a href="https://www.azleg.gov/ars/13/03552.htm" target="_blank" rel="noopener noreferrer">13-3552</a>, <a href="https://www.azleg.gov/ars/13/03553.htm" target="_blank" rel="noopener noreferrer">13-3553</a>, <a href="https://www.azleg.gov/ars/13/03554.htm" target="_blank" rel="noopener noreferrer">13-3554</a>), and sex trafficking, including child sex trafficking (<a href="https://www.azleg.gov/ars/13/01307.htm" target="_blank" rel="noopener noreferrer">13-1307</a>, <a href="https://www.azleg.gov/ars/13/03212.htm" target="_blank" rel="noopener noreferrer">13-3212</a>). Sex offender registration violations (<a href="https://www.azleg.gov/ars/13/03821.htm" target="_blank" rel="noopener noreferrer">13-3821</a>) are not included.</p>
+        <p>Vehicular crimes include DUI, extreme DUI, and aggravated DUI (<a href="https://www.azleg.gov/ars/28/01381.htm" target="_blank" rel="noopener noreferrer">28-1381</a>, <a href="https://www.azleg.gov/ars/28/01382.htm" target="_blank" rel="noopener noreferrer">28-1382</a>, <a href="https://www.azleg.gov/ars/28/01383.htm" target="_blank" rel="noopener noreferrer">28-1383</a>), leaving the scene of a collision (<a href="https://www.azleg.gov/ars/28/00661.htm" target="_blank" rel="noopener noreferrer">28-661</a>, <a href="https://www.azleg.gov/ars/28/00662.htm" target="_blank" rel="noopener noreferrer">28-662</a>), unlawful flight (<a href="https://www.azleg.gov/ars/28/00622.htm" target="_blank" rel="noopener noreferrer">28-622</a>, <a href="https://www.azleg.gov/ars/28/00622-01.htm" target="_blank" rel="noopener noreferrer">28-622.01</a>), reckless driving (<a href="https://www.azleg.gov/ars/28/00693.htm" target="_blank" rel="noopener noreferrer">28-693</a>), and driving on a suspended or revoked license (<a href="https://www.azleg.gov/ars/28/03473.htm" target="_blank" rel="noopener noreferrer">28-3473</a>). Vehicle theft (<a href="https://www.azleg.gov/ars/13/01814.htm" target="_blank" rel="noopener noreferrer">13-1814</a>) is not included.</p>
+        <p>Fentanyl-related cases are those whose record contains the word “fentanyl.” Narcotic drug charges (<a href="https://www.azleg.gov/ars/13/03408.htm" target="_blank" rel="noopener noreferrer">13-3408</a>) that do not name fentanyl are not counted, so the true number is likely higher.</p>
+        <h2>About these numbers</h2>
+        <p>Every person charged with a crime is presumed innocent unless and until proven guilty in court. These numbers count cases, not convictions.</p>
+        <p>Each number is a court case, not an individual charge, a victim, or an incident. One case can include more than one type of crime, so the four totals should not be added together.</p>
+        <p>Months are based on the date the case was entered into the office’s records. No December cases had been entered when this report was prepared on December 31, 2026.</p>
+        <p>The agency is the one recorded on the case. The Department of Public Safety (DPS) appears under several district names, shown separately.</p>
+      </div>
+      
+    <div class="table-wrap" style="margin-top:28px">
+      <table>
+        <caption>Homicides: cases entered in 2026 by agency and month</caption>
+        <thead><tr><th scope='col'>Agency</th><th scope='col'>Jan</th><th scope='col'>Feb</th><th scope='col'>Mar</th><th scope='col'>Apr</th><th scope='col'>May</th><th scope='col'>Jun</th><th scope='col'>Jul</th><th scope='col'>Aug</th><th scope='col'>Sep</th><th scope='col'>Oct</th><th scope='col'>Nov</th><th scope='col'>Total</th></tr></thead>
+        <tbody><tr><th scope='row'>Casa Grande Police Department</th><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>1</td><td>–</td><td>–</td><td>8</td><td>–</td><td>–</td><td>10</td></tr><tr><th scope='row'>Pinal County Sheriff’s Office</th><td>–</td><td>–</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td><td>–</td><td>–</td><td>1</td><td>–</td><td>7</td></tr><tr><th scope='row'>Department of Corrections</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>4</td><td>4</td></tr><tr><th scope='row'>Eloy Police Department</th><td>–</td><td>1</td><td>–</td><td>–</td><td>1</td><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>3</td></tr><tr><th scope='row'>Apache Junction Police Department</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td></tr><tr><th scope='row'>Coolidge Police Department</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td></tr><tr><th scope='row'>Department of Public Safety (DPS)</th><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td></tr><tr><th scope='row'>Maricopa Police Department</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>1</td></tr><tr class="total"><th scope='row'>All agencies</th><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>4</td><td>3</td><td>1</td><td>8</td><td>1</td><td>4</td><td>28</td></tr></tbody>
+      </table>
+    </div>
+    
+    <div class="table-wrap" style="margin-top:28px">
+      <table>
+        <caption>Sex Crimes: cases entered in 2026 by agency and month</caption>
+        <thead><tr><th scope='col'>Agency</th><th scope='col'>Jan</th><th scope='col'>Feb</th><th scope='col'>Mar</th><th scope='col'>Apr</th><th scope='col'>May</th><th scope='col'>Jun</th><th scope='col'>Jul</th><th scope='col'>Aug</th><th scope='col'>Sep</th><th scope='col'>Oct</th><th scope='col'>Nov</th><th scope='col'>Total</th></tr></thead>
+        <tbody><tr><th scope='row'>Pinal County Sheriff’s Office</th><td>4</td><td>5</td><td>1</td><td>2</td><td>1</td><td>3</td><td>1</td><td>2</td><td>2</td><td>1</td><td>1</td><td>23</td></tr><tr><th scope='row'>Apache Junction Police Department</th><td>–</td><td>1</td><td>3</td><td>1</td><td>2</td><td>9</td><td>2</td><td>1</td><td>1</td><td>2</td><td>–</td><td>22</td></tr><tr><th scope='row'>Maricopa Police Department</th><td>1</td><td>–</td><td>1</td><td>3</td><td>–</td><td>3</td><td>3</td><td>1</td><td>3</td><td>–</td><td>1</td><td>16</td></tr><tr><th scope='row'>Florence Police Department</th><td>1</td><td>1</td><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>3</td><td>1</td><td>–</td><td>–</td><td>7</td></tr><tr><th scope='row'>Queen Creek Police Department</th><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>3</td><td>1</td><td>–</td><td>1</td><td>1</td><td>–</td><td>7</td></tr><tr><th scope='row'>Casa Grande Police Department</th><td>1</td><td>1</td><td>1</td><td>–</td><td>–</td><td>–</td><td>1</td><td>1</td><td>1</td><td>–</td><td>–</td><td>6</td></tr><tr><th scope='row'>Department of Homeland Security</th><td>–</td><td>–</td><td>–</td><td>1</td><td>2</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>4</td></tr><tr><th scope='row'>Coolidge Police Department</th><td>1</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>3</td></tr><tr><th scope='row'>Eloy Police Department</th><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>2</td></tr><tr><th scope='row'>Ak-Chin Police Department</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>1</td></tr><tr><th scope='row'>Scottsdale Police Department</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td></tr><tr><th scope='row'>Tucson Police Department</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>1</td></tr><tr class="total"><th scope='row'>All agencies</th><td>8</td><td>8</td><td>8</td><td>8</td><td>5</td><td>20</td><td>9</td><td>9</td><td>11</td><td>4</td><td>3</td><td>93</td></tr></tbody>
+      </table>
+    </div>
+    
+    <div class="table-wrap" style="margin-top:28px">
+      <table>
+        <caption>Vehicular Crimes: cases entered in 2026 by agency and month</caption>
+        <thead><tr><th scope='col'>Agency</th><th scope='col'>Jan</th><th scope='col'>Feb</th><th scope='col'>Mar</th><th scope='col'>Apr</th><th scope='col'>May</th><th scope='col'>Jun</th><th scope='col'>Jul</th><th scope='col'>Aug</th><th scope='col'>Sep</th><th scope='col'>Oct</th><th scope='col'>Nov</th><th scope='col'>Total</th></tr></thead>
+        <tbody><tr><th scope='row'>Pinal County Sheriff’s Office</th><td>34</td><td>61</td><td>62</td><td>55</td><td>56</td><td>63</td><td>75</td><td>70</td><td>76</td><td>114</td><td>55</td><td>721</td></tr><tr><th scope='row'>DPS, Casa Grande District 6</th><td>16</td><td>15</td><td>15</td><td>19</td><td>12</td><td>14</td><td>21</td><td>27</td><td>17</td><td>26</td><td>18</td><td>200</td></tr><tr><th scope='row'>Department of Public Safety (DPS)</th><td>14</td><td>10</td><td>12</td><td>22</td><td>16</td><td>16</td><td>20</td><td>20</td><td>21</td><td>27</td><td>21</td><td>199</td></tr><tr><th scope='row'>Queen Creek Police Department</th><td>6</td><td>1</td><td>11</td><td>4</td><td>4</td><td>7</td><td>9</td><td>12</td><td>4</td><td>10</td><td>13</td><td>81</td></tr><tr><th scope='row'>Apache Junction Police Department</th><td>6</td><td>7</td><td>3</td><td>5</td><td>5</td><td>6</td><td>6</td><td>8</td><td>7</td><td>8</td><td>10</td><td>71</td></tr><tr><th scope='row'>Ak-Chin Police Department</th><td>3</td><td>2</td><td>3</td><td>2</td><td>3</td><td>6</td><td>6</td><td>4</td><td>3</td><td>5</td><td>–</td><td>37</td></tr><tr><th scope='row'>Maricopa Police Department</th><td>2</td><td>4</td><td>2</td><td>3</td><td>3</td><td>4</td><td>5</td><td>3</td><td>4</td><td>5</td><td>1</td><td>36</td></tr><tr><th scope='row'>Casa Grande Police Department</th><td>–</td><td>1</td><td>1</td><td>2</td><td>1</td><td>4</td><td>2</td><td>2</td><td>5</td><td>7</td><td>2</td><td>27</td></tr><tr><th scope='row'>DPS, Apache Junction</th><td>2</td><td>–</td><td>2</td><td>2</td><td>4</td><td>1</td><td>–</td><td>2</td><td>2</td><td>2</td><td>4</td><td>21</td></tr><tr><th scope='row'>Coolidge Police Department</th><td>3</td><td>2</td><td>2</td><td>3</td><td>–</td><td>1</td><td>4</td><td>2</td><td>1</td><td>2</td><td>–</td><td>20</td></tr><tr><th scope='row'>Florence Police Department</th><td>2</td><td>3</td><td>–</td><td>3</td><td>1</td><td>2</td><td>1</td><td>2</td><td>2</td><td>–</td><td>2</td><td>18</td></tr><tr><th scope='row'>Gila River Police Department</th><td>3</td><td>1</td><td>–</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td><td>3</td><td>3</td><td>–</td><td>16</td></tr><tr><th scope='row'>DPS, Globe District 11</th><td>5</td><td>–</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>–</td><td>2</td><td>2</td><td>1</td><td>15</td></tr><tr><th scope='row'>Superior Police Department</th><td>–</td><td>–</td><td>2</td><td>2</td><td>1</td><td>–</td><td>1</td><td>1</td><td>1</td><td>–</td><td>1</td><td>9</td></tr><tr><th scope='row'>Eloy Police Department</th><td>–</td><td>–</td><td>–</td><td>4</td><td>–</td><td>–</td><td>–</td><td>1</td><td>1</td><td>–</td><td>1</td><td>7</td></tr><tr><th scope='row'>Pinal County Narcotic Task Force</th><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>3</td></tr><tr><th scope='row'>Central Arizona College</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>1</td></tr><tr><th scope='row'>DPS, Tucson</th><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td></tr><tr><th scope='row'>Drug Enforcement Administration</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>1</td></tr><tr><th scope='row'>Gilbert Police Department</th><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td></tr><tr><th scope='row'>Lake Havasu Police Department</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td></tr><tr><th scope='row'>Mesa Police Department</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>1</td></tr><tr><th scope='row'>Payson Police Department</th><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td></tr><tr><th scope='row'>Tohono O’odham Police Department</th><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td></tr><tr><th scope='row'>Agency not recorded</th><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td></tr><tr><th scope='row'>U.S. Border Patrol</th><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td></tr><tr class="total"><th scope='row'>All agencies</th><td>97</td><td>109</td><td>118</td><td>130</td><td>109</td><td>128</td><td>152</td><td>156</td><td>149</td><td>212</td><td>131</td><td>1,491</td></tr></tbody>
+      </table>
+    </div>
+    
+    <div class="table-wrap" style="margin-top:28px">
+      <table>
+        <caption>Fentanyl-Related: cases entered in 2026 by agency and month</caption>
+        <thead><tr><th scope='col'>Agency</th><th scope='col'>Jan</th><th scope='col'>Feb</th><th scope='col'>Mar</th><th scope='col'>Apr</th><th scope='col'>May</th><th scope='col'>Jun</th><th scope='col'>Jul</th><th scope='col'>Aug</th><th scope='col'>Sep</th><th scope='col'>Oct</th><th scope='col'>Nov</th><th scope='col'>Total</th></tr></thead>
+        <tbody><tr><th scope='row'>Apache Junction Police Department</th><td>–</td><td>2</td><td>–</td><td>–</td><td>2</td><td>1</td><td>–</td><td>1</td><td>1</td><td>–</td><td>2</td><td>9</td></tr><tr><th scope='row'>Maricopa Police Department</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>1</td><td>–</td><td>–</td><td>2</td></tr><tr><th scope='row'>Coolidge Police Department</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>1</td></tr><tr><th scope='row'>Florence Police Department</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td><td>1</td></tr><tr class="total"><th scope='row'>All agencies</th><td>0</td><td>2</td><td>0</td><td>0</td><td>2</td><td>1</td><td>1</td><td>1</td><td>2</td><td>0</td><td>4</td><td>13</td></tr></tbody>
+      </table>
+    </div>
+    
     </section>
     
   </main>
-  <footer class="mt-16 border-t border-navy-900/10 bg-navy-900 text-sand-50">
-    <div class="wrap grid gap-10 py-12 md:grid-cols-3">
+  <footer class="site-footer">
+    <div class="footer-grid">
       <div>
-        <div class="mb-4 inline-block rounded-lg bg-sand-50 px-3 py-2">
-          <img src="assets/images/Footer-logo.svg" alt="Pinal County and County Attorney logo" class="h-16 w-auto">
-        </div>
-        <p class="max-w-sm text-sm leading-6 text-sand-100">The Pinal County Attorney's Office seeks the fair and impartial administration of justice for all.</p>
-        <p class="mt-4 text-sm"><a class="hover:underline" href="mailto:pinalcountyattorney@pinal.gov">pinalcountyattorney@pinal.gov</a><br>
-        <a class="hover:underline" href="tel:+15208666271">(520) 866-6271</a></p>
+        <h2>Pinal County Attorney</h2>
+        <p style="margin-top:12px">971 N. Jason Lopez Circle<br>Florence, AZ 85132</p>
+        <a href="tel:+15208666271">(520) 866-6271</a>
+        <a href="mailto:pinalcountyattorney@pinal.gov">pinalcountyattorney@pinal.gov</a>
       </div>
       <div>
-        <h2 class="font-serif text-lg">Office</h2>
-        <ul class="mt-3 space-y-2 text-sm">
-          <li><a class="hover:underline" href="press-releases.html">Press Releases</a></li>
-          <li><a class="hover:underline" href="in-the-news.html">In The News</a></li>
-          <li><a class="hover:underline" href="victim-services.html">Victim Services</a></li>
-          <li><a class="hover:underline" href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a></li>
-          <li><a class="hover:underline" href="https://app.powerbigov.us/view?r=eyJrIjoiYjdiMzYyMjQtNDM3NS00OWMzLTk4YjctNWEwYTRkYWI5YTczIiwidCI6ImNkMmUzMDI1LTIyN2ItNDQ1Yy04ZmU4LWQxYzU3NTI4NzMzNyJ9" target="_blank" rel="noopener noreferrer">Criminal Statistics</a></li>
-          <li><a class="hover:underline" href="contact.html">Contact Us</a></li>
-        </ul>
+        <h2>The Office</h2>
+        <a href="press-releases.html">Press &amp; News</a>
+        <a href="victim-services.html">Victim Services</a>
+        <a href="https://www.governmentjobs.com/careers/pinalcounty?department%5B0%5D=County%20Attorney&amp;sort=PositionTitle%7CAscending" target="_blank" rel="noopener noreferrer">Job Opportunities</a>
+        <a href="criminal-statistics.html">Criminal Statistics</a>
       </div>
       <div>
-        <h2 class="font-serif text-lg">Pinal County</h2>
-        <ul class="mt-3 space-y-2 text-sm">
-          <li><a class="hover:underline" href="https://www.pinal.gov/" target="_blank" rel="noopener noreferrer">Pinal County</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/157/Departments" target="_blank" rel="noopener noreferrer">Offices &amp; Departments</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/374/Board-of-Supervisors" target="_blank" rel="noopener noreferrer">Board of Supervisors</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/473/Boards-Commissions" target="_blank" rel="noopener noreferrer">Boards &amp; Commissions</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/1335/" target="_blank" rel="noopener noreferrer">Pinal Emergency Notification System (PENS)</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/293/Public-Records-Request" target="_blank" rel="noopener noreferrer">Public Record Request</a></li>
-          <li><a class="hover:underline" href="https://www.pinal.gov/QuickLinks.aspx?CID=690" target="_blank" rel="noopener noreferrer">County Resources</a></li>
-        </ul>
-        <p class="mt-4 flex gap-4 text-sm">
-          <a class="hover:underline" href="https://www.facebook.com/PCAOAZ" target="_blank" rel="noopener noreferrer">Facebook</a>
-          <a class="hover:underline" href="https://www.instagram.com/PCAOAZ" target="_blank" rel="noopener noreferrer">Instagram</a>
-          <a class="hover:underline" href="https://x.com/PCAOAZ" target="_blank" rel="noopener noreferrer">X</a>
-        </p>
+        <h2>Contact</h2>
+        <a href="mailto:PCAO.Media@pinal.gov">Media: PCAO.Media@pinal.gov</a>
+        <a href="tel:+15205177650">(520) 517-7650</a>
+        <a href="contact.html">Contact the office</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+      <div>
+        <h2>Follow</h2>
+        <a href="https://www.youtube.com/@PCAOAZ" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.instagram.com/PCAOAZ" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.facebook.com/PCAOAZ" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://x.com/PCAOAZ" target="_blank" rel="noopener noreferrer">X</a>
       </div>
     </div>
-    <div class="border-t border-white/10">
-      <div class="wrap flex flex-wrap items-center justify-between gap-3 py-4 text-sm text-sand-100">
-        <p>2026 © Pinal County Attorney | All Rights Reserved</p>
-        <p><a class="hover:underline" href="privacy-policy.html">Privacy Policy</a></p>
-      </div>
+    <nav class="footer-links" aria-label="Pinal County">
+      <a href="https://www.pinal.gov/157/Departments" target="_blank" rel="noopener noreferrer">Offices &amp; Departments</a>
+      <a href="https://www.pinal.gov/374/Board-of-Supervisors" target="_blank" rel="noopener noreferrer">Board of Supervisors</a>
+      <a href="https://www.pinal.gov/473/Boards-Commissions" target="_blank" rel="noopener noreferrer">Boards &amp; Commissions</a>
+      <a href="https://www.pinal.gov/1335/" target="_blank" rel="noopener noreferrer">Emergency Notifications (PENS)</a>
+      <a href="https://www.pinal.gov/293/Public-Records-Request" target="_blank" rel="noopener noreferrer">Public Records Requests</a>
+      <a href="https://www.pinal.gov/QuickLinks.aspx?CID=690" target="_blank" rel="noopener noreferrer">County Resources</a>
+    </nav>
+    <div class="footer-bar">
+      <span>In an emergency, call 911.</span>
+      <span>© 2026 Pinal County Attorney. All rights reserved.</span>
     </div>
   </footer>
   <script src="js/site.js"></script>

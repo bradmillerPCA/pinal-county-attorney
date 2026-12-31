@@ -1,8 +1,10 @@
 # Pinal County Attorney's Office website
 
-This repository is a modern static redesign of [https://pinalcountyattorney.org](https://pinalcountyattorney.org). It is plain HTML, CSS, and JavaScript. It does not need WordPress, Beaver Builder, PHP, or a database, and it can be hosted for free on GitHub Pages.
+This repository is a clean static redesign of [https://pinalcountyattorney.org](https://pinalcountyattorney.org). It is plain HTML, CSS, and JavaScript. It does not need WordPress, Beaver Builder, PHP, or a database, and it can be hosted for free on GitHub Pages.
 
-The previous public site was reviewed and its key pages, contact details, press releases, news links, victim-services links, and official images were ported. Facts that could not be retrieved are marked with a visible **TODO** on the relevant page.
+The visual system follows the office’s current civic redesign: warm paper, navy, and brass, with Libre Bodoni and Instrument Sans, the courthouse hero photograph, a sticky header, clear action cards, and restrained motion. Movement is disabled when the browser requests reduced motion.
+
+The public site was reviewed again on December 31, 2026, and its current pages, contact details, press releases, news links, victim-services information, 2026 crime statistics, and official images were ported. Facts that are still unpublished are marked with a visible **TODO** on the relevant page.
 
 ## Pages
 
@@ -11,11 +13,11 @@ The previous public site was reviewed and its key pages, contact details, press 
 - `about-brad-miller.html` — County Attorney biography
 - `org-chart.html` — Official organization chart
 - `victim-services.html` — Victim services overview and Pinal County resource links
-- `press-releases.html` and `press/*.html` — Press releases and PDF downloads
+- `press-releases.html` and `press/*.html` — Press releases, videos, and PDF downloads
 - `in-the-news.html` — Media coverage
+- `criminal-statistics.html` — 2026 case counts for January through November
 - `contact.html` — Office contact information and county resources
-- `gallery.html` — Photographs from the previous site
-- `criminal-statistics.html` — July 1, 2025 snapshot and live dashboard link
+- `gallery.html` — Photographs published on the current office website
 - `privacy-policy.html` — Privacy policy
 - `404.html` — Not-found page
 
@@ -35,8 +37,8 @@ The published site already includes compiled CSS and generated HTML. Rebuild onl
 
 ```bash
 npm install
-npx tailwindcss -i ./src/input.css -o ./css/site.css --minify
 python3 scripts/build_site.py
+npx tailwindcss -i ./src/input.css -o ./css/site.css --minify
 ```
 
 ## Deploy to GitHub Pages
@@ -88,15 +90,15 @@ GitHub's current custom-domain instructions are here: [https://docs.github.com/e
 
 ## Content notes
 
-- Office hours were not published on the previous PCAO website.
-- Victim Services phone, email, hours, and address were not published on the previous PCAO website. The Victim Services page keeps the official Pinal County links used by the old site.
-- The previous Gallery page contained placeholder event captions. Photographs were kept; event titles still need office review.
+- Office hours are still unpublished on pinalcountyattorney.org. The Contact page marks that with a TODO.
+- Victim Services now publishes (520) 866-6813 and the toll-free number 1 (800) 208-6897, ext. 6813. A separate Victim Services email, office hours, and street address are still unpublished.
+- The privacy policy still refers to a contact form. The current Contact page does not include a form, so this site uses email and phone only.
 - The previous In The News item for the March 30, 2025 San Tan Valley story linked to an unrelated article. This site uses the matching SanTanValley.com article.
-- Job openings remain on the Pinal County GovernmentJobs listing used by the previous site.
-- Live criminal statistics remain on the Power BI dashboard used by the previous site.
+- Job openings remain on the Pinal County GovernmentJobs listing.
+- Crime statistics are the 2026 January–November report published on the current site. December cases were not included in that report.
 
 ## Licenses
 
-Original site code is MIT licensed. See `LICENSE`. Tailwind CSS is MIT licensed. Source Sans 3 and Source Serif 4 are under the SIL Open Font License 1.1. See `THIRD_PARTY.md`.
+Original site code is MIT licensed. See `LICENSE`. Tailwind CSS is MIT licensed. Libre Bodoni and Instrument Sans are under the SIL Open Font License 1.1. See `THIRD_PARTY.md`.
 
 Official logos, photographs, and office text remain Pinal County / PCAO materials.
